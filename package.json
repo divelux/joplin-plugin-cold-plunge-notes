@@ -1,0 +1,48 @@
+{
+  "name": "joplin-plugin-cold-plunge-notes",
+  "version": "1.0.0",
+  "description": "Joplin plugin: tub volume calculator (gallons, liters, water weight, fill line) and a cold plunge session log table, inserted into the note.",
+  "author": "DIVELUX (https://diveluxwellness.com)",
+  "homepage": "https://diveluxwellness.com/tools/cold-plunge-volume-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divelux/joplin-plugin-cold-plunge-notes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/divelux/joplin-plugin-cold-plunge-notes/issues"
+  },
+  "scripts": {
+    "dist": "webpack --env joplin-plugin-config=buildMain && webpack --env joplin-plugin-config=buildExtraScripts && webpack --env joplin-plugin-config=createArchive",
+    "prepare": "npm run dist",
+    "updateVersion": "webpack --env joplin-plugin-config=updateVersion",
+    "update": "npx -p yo -p generator-joplin yo joplin --node-package-manager npm --update --force",
+    "lint": "eslint .",
+    "test": "node --test test/"
+  },
+  "license": "MIT",
+  "keywords": [
+    "joplin-plugin",
+    "cold-plunge",
+    "ice-bath",
+    "volume-calculator"
+  ],
+  "files": [
+    "publish"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^18.7.13",
+    "chalk": "^4.1.0",
+    "copy-webpack-plugin": "^11.0.0",
+    "eslint": "^9.39.5",
+    "fs-extra": "^10.1.0",
+    "glob": "^8.0.3",
+    "globals": "^17.14.0",
+    "tar": "^6.1.11",
+    "ts-loader": "^9.3.1",
+    "typescript": "^4.8.2",
+    "typescript-eslint": "^8.74.0",
+    "webpack": "^5.74.0",
+    "webpack-cli": "^4.10.0"
+  }
+}

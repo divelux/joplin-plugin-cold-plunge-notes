@@ -1,0 +1,13 @@
+{
+	"manifest_version": 1,
+	"id": "com.divelux.cold-plunge-notes",
+	"app_min_version": "3.0",
+	"version": "1.0.0",
+	"name": "Cold Plunge Notes",
+	"description": "Tools → Cold plunge: work out the water volume of a round, rectangular or oval tub (gallons, liters, water weight, fill line) and insert it into the note, or insert a session log table. Not medical advice.",
+	"author": "DIVELUX",
+	"homepage_url": "https://diveluxwellness.com/tools/cold-plunge-volume-calculator/",
+	"repository_url": "https://github.com/divelux/joplin-plugin-cold-plunge-notes",
+	"keywords": ["cold plunge", "ice bath", "volume", "calculator", "log", "wellness"],
+	"categories": ["productivity"]
+}
